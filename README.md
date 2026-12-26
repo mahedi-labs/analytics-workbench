@@ -1,6 +1,6 @@
-# 📊 Data Analytics Lab
+# 📊 Analytics Workbench
 
-Welcome to **Data Analytics Lab**, my personal workspace for exploring, practicing, and strengthening data analysis skills through hands-on exercises and practical projects.
+Welcome to **Analytics Workbench**, my personal workspace for exploring, practicing, and strengthening data analysis skills through hands-on exercises and practical projects.
 
 This repository serves as a collection of data analysis practices, exploratory investigations, statistical techniques, data visualizations, and analytical experiments developed throughout my learning journey.
 
@@ -84,7 +84,7 @@ Through this repository, I aim to:
 
 ## 📈 Progress
 
-**Data Analytics Lab** is an ongoing learning workspace.
+**Analytics Workbench** is an ongoing learning workspace.
 
 New exercises, analytical experiments, notebooks, and mini-projects will be added as I progress through my Data Analysis course and continue exploring analytical techniques.
 
@@ -92,12 +92,12 @@ New exercises, analytical experiments, notebooks, and mini-projects will be adde
 
 I'm **Md. Mahedi Hassan**, a Computer Science and Engineering enthusiast with interests in data analysis, data mining, machine learning, and software development.
 
-I enjoy exploring data, identifying meaningful patterns, and transforming raw information into actionable insights.
+My interests focus on applying analytical techniques to interpret complex data, identify significant trends, and generate valuable insights for data-driven decision-making.
 
 ## 🔗 Connect
 
 - **GitHub:** https://github.com/mahedi-labs
-- **Repository:** https://github.com/mahedi-labs/data-analytics-lab
+- **Repository:** https://github.com/mahedi-labs/analytics-workbench
 
 ---
 
